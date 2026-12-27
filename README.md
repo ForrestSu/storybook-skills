@@ -12,7 +12,7 @@
 
 ```bash
 git clone git@github.com:ForrestSu/storybook-skills.git
-cd storybook
+cd storybook-skills
 npm install
 ```
 
@@ -29,6 +29,8 @@ npm install
 ```
 
 **生成效果✨：**
+
+> 免本地安装，可以直接 [在线生成儿童绘本](https://socialistic.ai/zh/skill/storybook-skills-f64024?utm_source=github&utm_medium=readme&utm_campaign=20260601-kids-storybook-makers&utm_content=hyperlink)，输入故事主题与孩子年龄即可跑通完整绘本流程。
 
 <img src="./example.webp" width="800">
 
